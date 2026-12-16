@@ -33,13 +33,13 @@ interface PlaylistFrameSettingsProps {
 }
 
 const daysOfWeek = [
-	{ value: "monday", label: "M" },
-	{ value: "tuesday", label: "T" },
-	{ value: "wednesday", label: "W" },
-	{ value: "thursday", label: "T" },
-	{ value: "friday", label: "F" },
-	{ value: "saturday", label: "S" },
-	{ value: "sunday", label: "S" },
+	{ value: "monday", label: "Mon" },
+	{ value: "tuesday", label: "Tue" },
+	{ value: "wednesday", label: "Wed" },
+	{ value: "thursday", label: "Thu" },
+	{ value: "friday", label: "Fri" },
+	{ value: "saturday", label: "Sat" },
+	{ value: "sunday", label: "Sun" },
 ];
 
 export function PlaylistFrameSettings({
@@ -154,9 +154,9 @@ export function PlaylistFrameSettings({
 							key={day.value}
 							value={day.value}
 							aria-label={day.value}
-							className="h-8 w-full p-0"
+							className="h-8 w-full p-0 data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
 						>
-							<span className="text-xs font-semibold">{day.label}</span>
+							<span className="text-[11px] font-semibold">{day.label}</span>
 							<span className="sr-only">{i}</span>
 						</ToggleGroupItem>
 					))}
