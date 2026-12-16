@@ -3,8 +3,8 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { getAllFontVariables } from "@/lib/fonts";
 import { cn, getAppBaseUrl } from "@/lib/utils";
+import { getAllFontVariables } from "@/lib/web-fonts";
 
 const META_THEME_COLORS = {
 	light: "#ffffff",
