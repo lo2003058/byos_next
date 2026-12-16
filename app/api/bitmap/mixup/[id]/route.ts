@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import sharp from "sharp";
+import sharp, { type OverlayOptions } from "sharp";
 import { getCurrentUserId } from "@/lib/auth/get-user";
 import {
 	withDeviceApiKey,
@@ -281,7 +281,7 @@ async function renderMixupCompositePng(
 	);
 
 	// Build composite overlays
-	const overlays: sharp.OverlayOptions[] = [];
+	const overlays: OverlayOptions[] = [];
 
 	for (const { slot, buffer } of slotRenders) {
 		if (!buffer) continue;
